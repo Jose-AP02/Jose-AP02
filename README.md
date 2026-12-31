@@ -44,4 +44,3 @@ Todavía sin publicar. Saldrán cuando estén terminados.
 
 - **LSE** · reconocer lengua de signos española con la cámara. <br><sub>PyTorch, MediaPipe</sub>
 
-<sub>El gato de la cabecera sale de un grabado de J. J. Grandville, publicado en 1867.</sub>
