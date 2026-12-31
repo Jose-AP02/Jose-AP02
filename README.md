@@ -9,10 +9,10 @@ Hola, soy José Ángel. Estudio Ingeniería Informática, especialidad de IA, en
 
 ## Ya puedes probarlo
 
-**[PanPalCoche](https://jose-angel2007.github.io/PanPalCoche/)** · la gasolina más barata de Alcalá de Guadaíra, con mapa y precios oficiales. Si el Ministerio se cae, enseña los últimos precios guardados. ([código](https://github.com/Jose-Angel2007/PanPalCoche))
+**[PanPalCoche](https://jose-ap02.github.io/PanPalCoche/)** · la gasolina más barata de Alcalá de Guadaíra, con mapa y precios oficiales. Si el Ministerio se cae, enseña los últimos precios guardados. ([código](https://github.com/Jose-AP02/PanPalCoche))
 
 <p>
-  <a href="https://jose-angel2007.github.io/PanPalCoche/">
+  <a href="https://jose-ap02.github.io/PanPalCoche/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="img/panpalcoche-oscuro.webp">
       <img src="img/panpalcoche-claro.webp" alt="PanPalCoche: gasolineras ordenadas por precio junto a un mapa" width="100%">
