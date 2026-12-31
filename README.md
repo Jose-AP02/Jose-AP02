@@ -19,13 +19,13 @@ Hola, soy José Ángel. Estudio Ingeniería Informática, especialidad de IA, en
   </a>
 </p>
 
-**[plugins-claude](https://github.com/Jose-AP02/plugins-claude)** · mis plugins de Claude Code: auditar una app con usuarios simulados, buscar vídeos por lo que dicen, preparar un examen y cinco más. Se usan hablando.
+**[plugins-claude](https://github.com/Jose-AP02/plugins-claude)** · mis plugins de Claude Code: auditar una app con usuarios simulados, buscar vídeos por lo que dicen, preparar un examen y tres más. Se usan hablando.
 
 <p>
   <a href="https://github.com/Jose-AP02/plugins-claude">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="img/plugins-claude-oscuro.webp">
-      <img src="img/plugins-claude-claro.webp" alt="Lista de ocho plugins con una frase de ejemplo para cada uno, junto a un informe de auditoría" width="100%">
+      <img src="img/plugins-claude-claro.webp" alt="Lista de seis plugins con una frase de ejemplo para cada uno, junto a un informe de auditoría" width="100%">
     </picture>
   </a>
 </p>
