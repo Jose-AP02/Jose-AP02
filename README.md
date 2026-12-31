@@ -11,6 +11,14 @@ Hola, soy José Ángel. Estudio Ingeniería Informática, especialidad de IA, en
 
 ## Ya puedes probarlo
 
+**[dotfiles-windows](https://github.com/Jose-AP02/dotfiles-windows)** · mi Windows 11 con el flujo de mi Arch Linux: un escritorio normal y otro que coloca las ventanas solo, con barra, atajos y galería de fondos. Se instala con un script y se puede deshacer.
+
+<p>
+  <a href="https://github.com/Jose-AP02/dotfiles-windows">
+    <img src="img/dotfiles-windows.webp" alt="Escritorio de Windows con tres terminales repartidas y una barra de datos arriba" width="100%">
+  </a>
+</p>
+
 **[PanPalCoche](https://jose-ap02.github.io/PanPalCoche/)** · la gasolina más barata de Alcalá de Guadaíra, con mapa y precios oficiales. Si el Ministerio se cae, enseña los últimos precios guardados. ([código](https://github.com/Jose-AP02/PanPalCoche))
 
 <p>
@@ -22,14 +30,6 @@ Hola, soy José Ángel. Estudio Ingeniería Informática, especialidad de IA, en
   </a>
   <br>
   <sub>Mapa: © colaboradores de <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></sub>
-</p>
-
-**[dotfiles-windows](https://github.com/Jose-AP02/dotfiles-windows)** · mi Windows 11 con el flujo de mi Arch Linux: un escritorio normal y otro que coloca las ventanas solo, con barra, atajos y galería de fondos. Se instala con un script y se puede deshacer.
-
-<p>
-  <a href="https://github.com/Jose-AP02/dotfiles-windows">
-    <img src="img/dotfiles-windows.webp" alt="Escritorio de Windows con tres terminales repartidas y una barra de datos arriba" width="100%">
-  </a>
 </p>
 
 ## En el taller
