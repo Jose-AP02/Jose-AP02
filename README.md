@@ -7,6 +7,8 @@
 
 Hola, soy José Ángel. Estudio Ingeniería Informática, especialidad de IA, en la Universidad de Sevilla. Aprendo construyendo cosas: aplicaciones, juegos y algún que otro cacharro con soldador.
 
+**[YouTube](https://www.youtube.com/@joseangel.andrade)** · **[LinkedIn](https://www.linkedin.com/in/jose-angel-andrade-8679b92b4/)**
+
 ## Ya puedes probarlo
 
 **[PanPalCoche](https://jose-ap02.github.io/PanPalCoche/)** · la gasolina más barata de Alcalá de Guadaíra, con mapa y precios oficiales. Si el Ministerio se cae, enseña los últimos precios guardados. ([código](https://github.com/Jose-AP02/PanPalCoche))
